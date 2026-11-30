@@ -1,11 +1,6 @@
 [
   {
     "date": "2026-11-30",
-    "release_id": 488,
-    "release_name": "Brave-Butters-Kelley Indexes"
-  },
-  {
-    "date": "2026-11-30",
     "release_id": 200,
     "release_name": "CBOE Market Statistics"
   },
@@ -158,6 +153,11 @@
     "date": "2026-11-30",
     "release_id": 189,
     "release_name": "Standard & Poors"
+  },
+  {
+    "date": "2026-11-30",
+    "release_id": 469,
+    "release_name": "State Unemployment Insurance Weekly Claims Report"
   },
   {
     "date": "2026-11-30",
@@ -603,6 +603,11 @@
     "date": "2026-12-03",
     "release_id": 742,
     "release_name": "Bankrate Monitor (BRM) National Index"
+  },
+  {
+    "date": "2026-12-03",
+    "release_id": 488,
+    "release_name": "Brave-Butters-Kelley Indexes"
   },
   {
     "date": "2026-12-03",
