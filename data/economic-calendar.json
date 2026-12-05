@@ -1,11 +1,6 @@
 [
   {
     "date": "2026-12-05",
-    "release_id": 441,
-    "release_name": "Coinbase Cryptocurrencies"
-  },
-  {
-    "date": "2026-12-05",
     "release_id": 101,
     "release_name": "FOMC Press Release"
   },
@@ -18,6 +13,11 @@
     "date": "2026-12-05",
     "release_id": 1033,
     "release_name": "Select time series based on the U.S. Survey of Working Arrangements and Attitudes (SWAA)"
+  },
+  {
+    "date": "2026-12-05",
+    "release_id": 441,
+    "release_name": "Coinbase Cryptocurrencies"
   },
   {
     "date": "2026-12-06",
