@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-09",
-    "release_id": 200,
-    "release_name": "CBOE Market Statistics"
+    "release_id": 354,
+    "release_name": "An Arbitrage-Free Three-Factor Term Structure Model and the Recent Behavior of Long-Term Yields and Distant-Horizon Forward Rates"
   },
   {
     "date": "2026-12-09",
@@ -11,23 +11,8 @@
   },
   {
     "date": "2026-12-09",
-    "release_id": 441,
-    "release_name": "Coinbase Cryptocurrencies"
-  },
-  {
-    "date": "2026-12-09",
     "release_id": 86,
     "release_name": "Commercial Paper"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 72,
-    "release_name": "Daily Treasury Inflation-Indexed Securities"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 197,
-    "release_name": "Dow Jones Averages"
   },
   {
     "date": "2026-12-09",
@@ -61,28 +46,8 @@
   },
   {
     "date": "2026-12-09",
-    "release_id": 18,
-    "release_name": "H.15 Selected Interest Rates"
-  },
-  {
-    "date": "2026-12-09",
     "release_id": 504,
     "release_name": "Historical Overnight AMERIBOR Unsecured Interest Rate"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 209,
-    "release_name": "ICE BofA Indices"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 185,
-    "release_name": "Interest Rate on Reserve Balances"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 304,
-    "release_name": "Interest Rate Spreads"
   },
   {
     "date": "2026-12-09",
@@ -111,16 +76,6 @@
   },
   {
     "date": "2026-12-09",
-    "release_id": 427,
-    "release_name": "Moody's Daily Corporate Bond Yield Averages"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 328,
-    "release_name": "Nasdaq Daily Index Data"
-  },
-  {
-    "date": "2026-12-09",
     "release_id": 342,
     "release_name": "Natural Gas Spot and Futures Prices (NYMEX)"
   },
@@ -131,11 +86,6 @@
   },
   {
     "date": "2026-12-09",
-    "release_id": 473,
-    "release_name": "Optimal Blue Mortgage Market Indices"
-  },
-  {
-    "date": "2026-12-09",
     "release_id": 375,
     "release_name": "Overnight Bank Funding Rate Data"
   },
@@ -143,11 +93,6 @@
     "date": "2026-12-09",
     "release_id": 23,
     "release_name": "Ramp AI Index"
-  },
-  {
-    "date": "2026-12-09",
-    "release_id": 242,
-    "release_name": "Recession Indicators Series"
   },
   {
     "date": "2026-12-09",
@@ -176,11 +121,6 @@
   },
   {
     "date": "2026-12-09",
-    "release_id": 189,
-    "release_name": "Standard & Poors"
-  },
-  {
-    "date": "2026-12-09",
     "release_id": 187,
     "release_name": "St. Louis Fed Financial Stress Index"
   },
@@ -198,6 +138,86 @@
     "date": "2026-12-09",
     "release_id": 1105,
     "release_name": "Tri-Party General Collateral Rate Data"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 200,
+    "release_name": "CBOE Market Statistics"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 441,
+    "release_name": "Coinbase Cryptocurrencies"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 72,
+    "release_name": "Daily Treasury Inflation-Indexed Securities"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 197,
+    "release_name": "Dow Jones Averages"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 18,
+    "release_name": "H.15 Selected Interest Rates"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 209,
+    "release_name": "ICE BofA Indices"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 185,
+    "release_name": "Interest Rate on Reserve Balances"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 304,
+    "release_name": "Interest Rate Spreads"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 427,
+    "release_name": "Moody's Daily Corporate Bond Yield Averages"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 328,
+    "release_name": "Nasdaq Daily Index Data"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 473,
+    "release_name": "Optimal Blue Mortgage Market Indices"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 455,
+    "release_name": "Quarterly Summary of State & Local Tax Revenue"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 242,
+    "release_name": "Recession Indicators Series"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 401,
+    "release_name": "SOI Tax Stats - Historical Data Tables"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 189,
+    "release_name": "Standard & Poors"
+  },
+  {
+    "date": "2026-12-09",
+    "release_id": 234,
+    "release_name": "World Development Indicators"
   },
   {
     "date": "2026-12-10",
