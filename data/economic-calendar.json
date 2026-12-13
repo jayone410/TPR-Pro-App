@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "release_id": 101,
-    "release_name": "FOMC Press Release"
-  },
-  {
-    "date": "2026-12-12",
-    "release_id": 441,
-    "release_name": "Coinbase Cryptocurrencies"
-  },
-  {
     "date": "2026-12-13",
     "release_id": 441,
     "release_name": "Coinbase Cryptocurrencies"
@@ -986,6 +976,16 @@
   },
   {
     "date": "2026-12-19",
+    "release_id": 101,
+    "release_name": "FOMC Press Release"
+  },
+  {
+    "date": "2026-12-20",
+    "release_id": 441,
+    "release_name": "Coinbase Cryptocurrencies"
+  },
+  {
+    "date": "2026-12-20",
     "release_id": 101,
     "release_name": "FOMC Press Release"
   }
