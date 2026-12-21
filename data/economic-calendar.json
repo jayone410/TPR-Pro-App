@@ -6,6 +6,11 @@
   },
   {
     "date": "2026-12-21",
+    "release_id": 86,
+    "release_name": "Commercial Paper"
+  },
+  {
+    "date": "2026-12-21",
     "release_id": 279,
     "release_name": "Economic Policy Uncertainty"
   },
@@ -26,8 +31,33 @@
   },
   {
     "date": "2026-12-21",
+    "release_id": 15,
+    "release_name": "G.5 Foreign Exchange Rates"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 17,
+    "release_name": "H.10 Foreign Exchange Rates"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 18,
+    "release_name": "H.15 Selected Interest Rates"
+  },
+  {
+    "date": "2026-12-21",
     "release_id": 504,
     "release_name": "Historical Overnight AMERIBOR Unsecured Interest Rate"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 185,
+    "release_name": "Interest Rate on Reserve Balances"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 304,
+    "release_name": "Interest Rate Spreads"
   },
   {
     "date": "2026-12-21",
@@ -36,8 +66,28 @@
   },
   {
     "date": "2026-12-21",
+    "release_id": 4,
+    "release_name": "Kansas City Fed Policy Rate Skew"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 739,
+    "release_name": "Kansas City Fed Policy Rate Uncertainty"
+  },
+  {
+    "date": "2026-12-21",
     "release_id": 484,
     "release_name": "Key ECB Interest Rates"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 427,
+    "release_name": "Moody's Daily Corporate Bond Yield Averages"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 317,
+    "release_name": "National Rates and Rate Caps - Monthly Update"
   },
   {
     "date": "2026-12-21",
@@ -81,6 +131,16 @@
   },
   {
     "date": "2026-12-21",
+    "release_id": 379,
+    "release_name": "Temporary Open Market Operations"
+  },
+  {
+    "date": "2026-12-21",
+    "release_id": 480,
+    "release_name": "Total Energy"
+  },
+  {
+    "date": "2026-12-21",
     "release_id": 1105,
     "release_name": "Tri-Party General Collateral Rate Data"
   },
@@ -101,11 +161,6 @@
   },
   {
     "date": "2026-12-21",
-    "release_id": 86,
-    "release_name": "Commercial Paper"
-  },
-  {
-    "date": "2026-12-21",
     "release_id": 72,
     "release_name": "Daily Treasury Inflation-Indexed Securities"
   },
@@ -116,53 +171,13 @@
   },
   {
     "date": "2026-12-21",
-    "release_id": 17,
-    "release_name": "H.10 Foreign Exchange Rates"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 18,
-    "release_name": "H.15 Selected Interest Rates"
-  },
-  {
-    "date": "2026-12-21",
     "release_id": 209,
     "release_name": "ICE BofA Indices"
   },
   {
     "date": "2026-12-21",
-    "release_id": 185,
-    "release_name": "Interest Rate on Reserve Balances"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 304,
-    "release_name": "Interest Rate Spreads"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 4,
-    "release_name": "Kansas City Fed Policy Rate Skew"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 739,
-    "release_name": "Kansas City Fed Policy Rate Uncertainty"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 427,
-    "release_name": "Moody's Daily Corporate Bond Yield Averages"
-  },
-  {
-    "date": "2026-12-21",
     "release_id": 328,
     "release_name": "Nasdaq Daily Index Data"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 317,
-    "release_name": "National Rates and Rate Caps - Monthly Update"
   },
   {
     "date": "2026-12-21",
@@ -178,11 +193,6 @@
     "date": "2026-12-21",
     "release_id": 189,
     "release_name": "Standard & Poors"
-  },
-  {
-    "date": "2026-12-21",
-    "release_id": 379,
-    "release_name": "Temporary Open Market Operations"
   },
   {
     "date": "2026-12-22",
