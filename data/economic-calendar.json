@@ -1,8 +1,88 @@
 [
   {
     "date": "2026-12-24",
+    "release_id": 279,
+    "release_name": "Economic Policy Uncertainty"
+  },
+  {
+    "date": "2026-12-24",
     "release_id": 502,
     "release_name": "Euro Short Term Rate"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 378,
+    "release_name": "Federal Funds Data"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 101,
+    "release_name": "FOMC Press Release"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 504,
+    "release_name": "Historical Overnight AMERIBOR Unsecured Interest Rate"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 427,
+    "release_name": "Moody's Daily Corporate Bond Yield Averages"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 287,
+    "release_name": "Nikkei Indexes"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 375,
+    "release_name": "Overnight Bank Funding Rate Data"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 190,
+    "release_name": "Primary Mortgage Market Survey"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 2,
+    "release_name": "Risk-On Risk-Off Index"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 445,
+    "release_name": "Secured Overnight Financing Rate Data"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 483,
+    "release_name": "SOFR Averages and Index Data"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 492,
+    "release_name": "SONIA Interest Rate Benchmark"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 1105,
+    "release_name": "Tri-Party General Collateral Rate Data"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 34,
+    "release_name": "Truflation: Real-time Inflation Indexes"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 180,
+    "release_name": "Unemployment Insurance Weekly Claims Report"
+  },
+  {
+    "date": "2026-12-24",
+    "release_id": 465,
+    "release_name": "Weekly Economic Index (Lewis-Mertens-Stock)"
   },
   {
     "date": "2026-12-24",
@@ -31,26 +111,6 @@
   },
   {
     "date": "2026-12-24",
-    "release_id": 279,
-    "release_name": "Economic Policy Uncertainty"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 378,
-    "release_name": "Federal Funds Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 101,
-    "release_name": "FOMC Press Release"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 504,
-    "release_name": "Historical Overnight AMERIBOR Unsecured Interest Rate"
-  },
-  {
-    "date": "2026-12-24",
     "release_id": 209,
     "release_name": "ICE BofA Indices"
   },
@@ -71,18 +131,8 @@
   },
   {
     "date": "2026-12-24",
-    "release_id": 427,
-    "release_name": "Moody's Daily Corporate Bond Yield Averages"
-  },
-  {
-    "date": "2026-12-24",
     "release_id": 328,
     "release_name": "Nasdaq Daily Index Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 287,
-    "release_name": "Nikkei Indexes"
   },
   {
     "date": "2026-12-24",
@@ -91,43 +141,13 @@
   },
   {
     "date": "2026-12-24",
-    "release_id": 375,
-    "release_name": "Overnight Bank Funding Rate Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 190,
-    "release_name": "Primary Mortgage Market Survey"
-  },
-  {
-    "date": "2026-12-24",
     "release_id": 242,
     "release_name": "Recession Indicators Series"
   },
   {
     "date": "2026-12-24",
-    "release_id": 2,
-    "release_name": "Risk-On Risk-Off Index"
-  },
-  {
-    "date": "2026-12-24",
     "release_id": 100,
     "release_name": "Seasonal Credit Rate"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 445,
-    "release_name": "Secured Overnight Financing Rate Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 483,
-    "release_name": "SOFR Averages and Index Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 492,
-    "release_name": "SONIA Interest Rate Benchmark"
   },
   {
     "date": "2026-12-24",
@@ -138,26 +158,6 @@
     "date": "2026-12-24",
     "release_id": 379,
     "release_name": "Temporary Open Market Operations"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 1105,
-    "release_name": "Tri-Party General Collateral Rate Data"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 34,
-    "release_name": "Truflation: Real-time Inflation Indexes"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 180,
-    "release_name": "Unemployment Insurance Weekly Claims Report"
-  },
-  {
-    "date": "2026-12-24",
-    "release_id": 465,
-    "release_name": "Weekly Economic Index (Lewis-Mertens-Stock)"
   },
   {
     "date": "2026-12-25",
