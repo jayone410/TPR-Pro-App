@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-12-26",
-    "release_id": 101,
-    "release_name": "FOMC Press Release"
-  },
-  {
-    "date": "2026-12-26",
-    "release_id": 34,
-    "release_name": "Truflation: Real-time Inflation Indexes"
-  },
-  {
-    "date": "2026-12-26",
-    "release_id": 441,
-    "release_name": "Coinbase Cryptocurrencies"
-  },
-  {
     "date": "2026-12-27",
     "release_id": 441,
     "release_name": "Coinbase Cryptocurrencies"
@@ -776,6 +761,11 @@
   },
   {
     "date": "2027-01-02",
+    "release_id": 34,
+    "release_name": "Truflation: Real-time Inflation Indexes"
+  },
+  {
+    "date": "2027-01-03",
     "release_id": 34,
     "release_name": "Truflation: Real-time Inflation Indexes"
   }
