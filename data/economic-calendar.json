@@ -1,6 +1,11 @@
 [
   {
     "date": "2027-01-01",
+    "release_id": 311,
+    "release_name": "Currency and Coin Services"
+  },
+  {
+    "date": "2027-01-01",
     "release_id": 279,
     "release_name": "Economic Policy Uncertainty"
   },
@@ -13,6 +18,16 @@
     "date": "2027-01-01",
     "release_id": 8,
     "release_name": "Kalshi Market-Implied Probabilities"
+  },
+  {
+    "date": "2027-01-01",
+    "release_id": 387,
+    "release_name": "Minimum Wage Rate by State"
+  },
+  {
+    "date": "2027-01-01",
+    "release_id": 285,
+    "release_name": "Penn World Table 11.0"
   },
   {
     "date": "2027-01-01",
@@ -31,18 +46,23 @@
   },
   {
     "date": "2027-01-01",
+    "release_id": 99,
+    "release_name": "Budget and Economic Outlook"
+  },
+  {
+    "date": "2027-01-01",
     "release_id": 441,
     "release_name": "Coinbase Cryptocurrencies"
   },
   {
     "date": "2027-01-01",
-    "release_id": 209,
-    "release_name": "ICE BofA Indices"
+    "release_id": 370,
+    "release_name": "Financial Access Survey"
   },
   {
     "date": "2027-01-01",
-    "release_id": 476,
-    "release_name": "Job Postings on Indeed"
+    "release_id": 209,
+    "release_name": "ICE BofA Indices"
   },
   {
     "date": "2027-01-01",
@@ -58,6 +78,11 @@
     "date": "2027-01-01",
     "release_id": 242,
     "release_name": "Recession Indicators Series"
+  },
+  {
+    "date": "2027-01-01",
+    "release_id": 426,
+    "release_name": "U.S. Treasury-Owned Gold"
   },
   {
     "date": "2027-01-02",
