@@ -1,11 +1,6 @@
 [
   {
     "date": "2027-01-02",
-    "release_id": 441,
-    "release_name": "Coinbase Cryptocurrencies"
-  },
-  {
-    "date": "2027-01-02",
     "release_id": 101,
     "release_name": "FOMC Press Release"
   },
@@ -13,6 +8,11 @@
     "date": "2027-01-02",
     "release_id": 8,
     "release_name": "Kalshi Market-Implied Probabilities"
+  },
+  {
+    "date": "2027-01-02",
+    "release_id": 441,
+    "release_name": "Coinbase Cryptocurrencies"
   },
   {
     "date": "2027-01-02",
